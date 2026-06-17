@@ -40,6 +40,8 @@ backgrounds = {
     2: ["assets/hydro.jpg", "assets/hydro.png"],
     3: ["assets/thermal.jpg", "assets/thermal.png"],
     4: ["assets/grid_india.jpg", "assets/grid-india.png", "assets/grid.png"],
+    5: ["assets/nuclear.jpg", "assets/nuclear.png"],
+    6: ["assets/coal-fired.jpg", "assets/coal-fired.png"],
 }
 
 bg_path = resolve_path(*backgrounds.get(weekday, backgrounds[4]))
