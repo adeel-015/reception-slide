@@ -26,13 +26,13 @@ day = datetime.now().timetuple().tm_yday
 weekday = datetime.now().weekday()
 
 quotes = pd.read_csv(BASE_DIR / "quotes.csv", encoding="cp1252")
-selected = quotes.iloc[(day % len(quotes)) + 1]  # +1 to avoid header row if day % len(quotes) == 0
+selected = quotes.iloc[day % len(quotes)]
 
 facts_path = resolve_path("fact.csv", "facts.csv")
 if facts_path is None:
     raise FileNotFoundError("Could not find fact.csv or facts.csv")
 facts = pd.read_csv(facts_path, encoding="cp1252")
-fact = facts.iloc[(day % len(facts)) + 1]["fact"]
+fact = facts.iloc[day % len(facts)]["fact"]
 
 backgrounds = {
     0: ["assets/solar.jpg", "assets/solar.png"],
